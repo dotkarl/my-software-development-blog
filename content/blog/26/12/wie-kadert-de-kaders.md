@@ -1,8 +1,8 @@
 ---
 title: "Wie kadert de kaders?"
 author: "Karl van Heijster"
-date: 2026-10-19T08:18:06+02:00
-draft: true
+date: 2026-12-04T07:53:44+01:00
+draft: false
 comments: true
 tags: ["procesverbetering", "software architect (rol)"]
 summary: "Je pleit voor een systeem waarin de macht ongelijk verdeeld is. Prima, dat kan een keuze zijn. Maar dat werkt alleen als de mensen in die machtspositie een bepaalde grondhouding hebben. Hun grondhouding moet zijn: ik neem aan dat ik dingen over het hoofd zie en ik verwelkom tegengeluid."
