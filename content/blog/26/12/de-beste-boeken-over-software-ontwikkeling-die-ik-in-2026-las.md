@@ -1,8 +1,8 @@
 ---
 title: "De beste boeken over software ontwikkeling die ik in 2026 las"
 author: "Karl van Heijster"
-date: 2026-10-30T10:12:11+01:00
-draft: true
+date: 2026-12-11T07:52:18+01:00
+draft: false
 comments: true
 tags: ["boeken", "toplijsten"]
 summary: "*Cultures of Programming* is een aanrader voor iedereen met interesse in het vakgebied. Wat mij het meest bij is gebleven is de notie van programmeerculturen. Thomas Petricek onderscheidt er vijf: die van wiskundigen, hackers, ingenieurs, managers en humanisten. Alle bezien ze het vakgebied vanuit een iets andere lens, en daardoor brengen ze andere ideeën en technieken ter tafel. -- Die veelvoud aan perspectieven maakt dit boek een filosofische excercitie met als centrale inzet: wat is programmeren nu eigenlijk?"
@@ -35,7 +35,7 @@ Van alle boeken dit ik het afgelopen jaar las, heeft deze mijn gedrag op de werk
 Het is als tech lead jouw taak de omstandigheden te creëren waarin het team haar mijlpalen kan raken en kan groeien bovendien. Het is niet jouw taak die mijlpalen allemaal zelf af te tikken. In mijn eigen context uit dat zich in regelmatige één-op-ééntjes met mijn teamleden, om voeling te krijgen en houden met waar zij tegen aan lopen en waar zij naartoe willen. Die informatie helpt me om taken gecontroleerd uit te besteden en hen daar zo goed mogelijk in te begeleiden. 
 
 
-Dat de ruimte die dat creëert regelmatig wordt ingevuld door bedrijfspolitiek, is niet altijd even leuk. Maar het alternatief is erger: moeten dealen met die politiek terwijl een gefrustreerd en hulpeloos team op mij wacht om beslissingen te maken over zaken waar alleen ik iets van af weet. Het is makkelijk om overweldigd te raken in de rol van *tech lead*; dit boek is een onmisbaar hulpmiddel om dat te voorkomen.
+Dat de ruimte die dat creëert regelmatig wordt ingevuld door bedrijfspolitiek ([mijmerde](/blog/26/10/mijmering/ "'Mijmering'") hij), is niet altijd even leuk. Maar het alternatief is erger: moeten dealen met die politiek terwijl een gefrustreerd en hulpeloos team op mij wacht om beslissingen te maken over zaken waar alleen ik iets van af weet. Het is makkelijk om overweldigd te raken in de rol van *tech lead*; dit boek is een goed hulpmiddel om dat te voorkomen.
 
 
 ### 3. Adam Tornhill - [*Your Code as a Crime Scene (Second Edition): Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your Programs*](https://pragprog.com/titles/atcrime2/your-code-as-a-crime-scene-second-edition/)
@@ -47,10 +47,13 @@ Stel dat een criminoloog naar een codebase zou kijken, wat zou die dan zien? Die
 ### 4. Steve Freeman & Nat Pryce - [*Growing Object-Oriented Software, Guided by Tests*](https://growing-object-oriented-software.com/)
 
 
-Lezers van dit blog weten dat ik al tijden een fervent pleitbezorger ben van [Test-Driven Development](/tags/test-driven-development/ "Blogs met de tag 'test-driven development'") (TDD), dus het is eigenlijk een wonder dat het zo lang geduurd heeft voordat ik toekwam aan deze klassieker in de vakliteratuur. Wat opvalt: de TDD van Freeman en Pryce verschilt sterk van mijn eigen TDD (en van die van [Kent Beck](https://www.kentbeck.com/), bekent hij in het voorwoord). Op sommige punten volg ik hen, zoals het idee dat je het best van buiten kunt beginnen en dan naar binnen werkt. Maar hun codestijl is anders dan die van mij -- zuiverder [object-georiënteerd](/tags/objectgeoriënteerd-programmeren/ "Blogs met de tag 'objectgeoriënteerd programmeren'") en minder [functioneel](/tags/functioneel-programmeren/ "Blogs met de tag 'functioneel programmeren'") -- en de scope van hun "binnenste" tests verschilt daarom ook.
+Lezers van dit blog weten dat ik al tijden een fervent pleitbezorger ben van [Test-Driven Development](/tags/test-driven-development/ "Blogs met de tag 'test-driven development'") (TDD), dus het is eigenlijk een wonder dat het zo lang geduurd heeft voordat ik toekwam aan deze klassieker in de vakliteratuur. 
 
 
-Ik zou dit boek niet aanraden voor mensen die met TDD willen beginnen. Maar zij die hun eigen manier van ontwikkelen willen met de stijl van een ander, vinden in dit boek een prachtig inkijkje in hoe een ander het aanvliegt. Juist het *verschil* in aanpak verrijkt het inzicht, in dit geval.
+Wat opvalt: de TDD van Freeman en Pryce verschilt sterk van mijn eigen TDD (en van die van [Kent Beck](https://www.kentbeck.com/), bekent hij in het voorwoord). Op sommige punten volg ik hen, zoals het idee dat je het best van buiten kunt beginnen en dan naar binnen werkt. Maar hun codestijl is anders dan die van mij -- zuiverder [object-georiënteerd](/tags/objectgeoriënteerd-programmeren/ "Blogs met de tag 'objectgeoriënteerd programmeren'") en minder [functioneel](/tags/functioneel-programmeren/ "Blogs met de tag 'functioneel programmeren'") -- en de scope van hun "binnenste" tests verschilt daarom ook.
+
+
+Ik zou dit boek niet aanraden voor mensen die met TDD willen beginnen. Maar zij die hun eigen manier van ontwikkelen willen, eh, ontwikkelen, vinden in dit boek een prachtig inkijkje in hoe een ander het aanvliegt. Juist het *verschil* in aanpak verrijkt het inzicht, in dit geval.
 
 
 ### 5. Emily Bache - [*Technical Agile Coaching with the Samman Method*](https://emilybache.com/samman-coaching-book/)
