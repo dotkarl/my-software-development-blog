@@ -1,8 +1,8 @@
 ---
 title: "Over de samenwerking"
 author: "Karl van Heijster"
-date: 2026-11-06T09:07:24+01:00
-draft: true
+date: 2026-12-18T12:07:56+01:00
+draft: false
 comments: true
 tags: ["politiek", "professionaliteit", "samenwerking", "software ontwikkelen", "verantwoordelijkheid"]
 summary: "Wij doen ons werk, en ineens zijn jullie daar: je moet component *a* voor deze functionaliteit gebruiken. -- Nee, jullie formuleerden het voorzichtiger: wat is ervoor nodig om component *a* voor deze functionaliteit te gebruiken? Dat geef ik jullie. -- Hoe het ook zij, duidelijk is dat jullie wilden dat we component *a* zouden gebruiken. Dat was besloten en zo zou het gaan."
@@ -69,6 +69,12 @@ Vervolgens, als we een gesprek aangaan over de samenwerking, dan is het: wij voe
 
 
 Dat was de lange versie (ik kan er ook, blijkt, lang over zijn). Dat is waarom er geen samenwerking is. -- Welnu, de vraag is: hoe nu verder?
+
+
+## Postscript
+
+
+*De bezwaren zijn uitgesproken. Die van de andere zijde evenzeer. En zo modderen we voort, hopende de strijd in een verbondschap om te kunnen zetten.*
 
 
 [^1]: We lezen in de boekenclub [*Learning Domain-Driven Design*](https://www.oreilly.com/library/view/learning-domain-driven-design/9781098100124/ "Vlad Khononov, 'Learning Domain-Driven Design: Aligning Software Architecture and Business Strategy', O'Reily Media Inc. 2021") van [Vlad Khononov](https://vladikk.com/). In [DDD](/tags/domain-driven-design/ "Blogs met de tag 'domain-driven design'")-termen: de functionaliteit bevindt zich in een generiek [subdomein](/tags/strategische-subdomeinen/ "Blogs met de tag 'strategische subdomeinen'"); wat jij voorstelt is dit te bombarderen tot een ondersteunend subdomein. Zie ook [deze blog](/blog/22/06/de-ontdekking-van-strategische-subdomeinen/ "'De ontdekking van strategische subdomeinen'"). Het boek kreeg overigens [een eervolle vermelding als één van mijn favoriete boeken van 2022](/blog/22/12/de-beste-boeken-over-software-ontwikkeling-die-ik-in-2022-las/ "'De beste boeken over software ontwikkeling die ik in 2022 las'").
