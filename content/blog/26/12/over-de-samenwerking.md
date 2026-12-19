@@ -71,6 +71,9 @@ Vervolgens, als we een gesprek aangaan over de samenwerking, dan is het: wij voe
 Dat was de lange versie (ik kan er ook, blijkt, lang over zijn). Dat is waarom er geen samenwerking is. -- Welnu, de vraag is: hoe nu verder?
 
 
+{{< asterisk >}}
+
+
 ## Postscript
 
 
