@@ -1,8 +1,8 @@
 ---
 title: "Twee soorten code"
 author: "Karl van Heijster"
-date: 2026-11-13T10:28:57+01:00
-draft: true
+date: 2026-12-25T12:07:56+01:00
+draft: false
 comments: true
 tags: ["integratietests", "intentie van code", "unit tests"]
 summary: "Wat is een unittest? Of, anders gezegd: wat is de *unit* in een unittest? En, daarmee corresponderend: wat is een integratietest? -- Het hangt er vanaf aan wie je het vraagt. Welke definitie je kiest is in principe om het even. Maar dat betekent niet dat elke definitie in principe even handig of nuttig is. Sommige definities doen bepaalde delen van de werkelijkheid oplichten die ons een bepaald inzicht bijbrengen."
@@ -57,10 +57,10 @@ De vraag is nu: hoe testen we elke soort code? De antwoorden zijn als volgt: *(1
 ## Twee soorten code
 
 
-De unit- en integratietests in de Detroitse school vertellen ons dus iets over de *soort* code die zij testen. Er zijn twee soorten tests, omdat er twee soorten code zijn. De soort test vertelt ons dat de code ofwel verantwoordelijk is voor het afhandelen van de domeinlogica, ofwel verantwoordelijk voor zaken in de infrastructuur. Beide soorten code moeten goed van elkaar gescheiden worden: een vermening leidt tot overgecompliceerde code.
+De unit- en integratietests in de Detroitse school vertellen ons dus iets over de *soort* code die zij testen. Er zijn twee soorten tests, omdat er twee soorten code zijn. De soort test vertelt ons dat de code ofwel verantwoordelijk is voor het afhandelen van de domeinlogica, ofwel verantwoordelijk voor zaken in de infrastructuur. Beide soorten code moeten goed van elkaar gescheiden worden: een vermenging leidt tot overgecompliceerde code.
 
 
-Een goed geschreven unittest valideert het gedrag van het systeem (en vertelt je dus ook, als je aan [Domain-Driven Design](/tags/domain-driven-design/ "Blogs met de tag 'domain-driven design'") (DDD) doet, hoe het probleemdomein eruit ziet). Een goed geschreven integratietest valideert de integratie met één of meerdere externe systemen.
+Een goed geschreven unittest valideert het gedrag van het systeem (en vertelt je dus ook, als je aan [Domain-Driven Design](/tags/domain-driven-design/ "Blogs met de tag 'domain-driven design'") doet, hoe het probleemdomein eruit ziet). Een goed geschreven integratietest valideert de integratie met één of meerdere externe systemen.
 
 
 Maar interessant zijn ook de slecht geschreven tests. Een slechte unittest vertelt ons iets over de interactie met een extern systeem. Dat is het soort tests dat louter en alleen test of de [mock](/tags/mocks/ "Blogs met de tag 'mocks'") doet wat het moet doen. Het probleem hier is de test. Een slechte integratietest vertelt ons iets over het gedrag van het systeem, maar heeft allerlei andere (sub)systemen nodig om dat voor elkaar te krijgen. Het probleem hier is de code zelf.
