@@ -34,5 +34,6 @@ Geautomatiseerde tests verhogen de kwaliteit van een systeem en houden ontwikkel
 - [Tests als documentatie](/blog/22/09/tests-als-documentatie/)
 - [Tests als vangnet](/blog/22/09/tests-als-vangnet/)
 - [Tests als ontwerpmiddel](/blog/22/09/tests-als-ontwerpmiddel/)
+- [Twee soorten code](/blog/26/12/twee-soorten-code/)
 - [Moet je dit willen testen?](/blog/21/08/moet-je-dit-willen-testen/)
 - [Goede code is geteste code](/blog/24/07/goede-code-is-geteste-code/)
